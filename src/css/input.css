@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root{
+    --width-front:200px;
+    --height-front:200px;
+    --bg-color:gold;
+}
+@theme{
+    --spacing-width-farhad:150px;
+    --spacing-height-farhad:150px;
+    --color-bg-color-farhad:pink;
+    --breakpoint-mobile:340px;
+    --breakpoint-desktop:1000px;
+}
